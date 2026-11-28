@@ -1,0 +1,205 @@
+{
+ "schema": 1,
+ "file": "KL-ideas-RiceRadio.md",
+ "project": "kl_riceradio",
+ "generated": "2026-11-27",
+ "register_version": "b63d365",
+ "doc_sha256": "672f733937eebd115709a6bbd3ffa716e7f362f37b22527a016bdcb6c4c0a7f2",
+ "links": [
+  {
+   "record": "act.emergency-banking-relief-act",
+   "category": "acts_of_congress",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1.pdf",
+   "record_hash": "80477fe03c9c",
+   "count": 1,
+   "texts": [
+    "the Emergency Banking Relief Act"
+   ]
+  },
+  {
+   "record": "act.federal-reserve-act",
+   "category": "acts_of_congress",
+   "url": "https://www.federalreserve.gov/aboutthefed/fract.htm",
+   "record_hash": "a3b5a60bb9f0",
+   "count": 1,
+   "texts": [
+    "Federal Reserve Act"
+   ]
+  },
+  {
+   "record": "case.erie-railroad-co-v-tompkins-1938",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/304/64/",
+   "record_hash": "4db722abcb3b",
+   "count": 2,
+   "texts": [
+    "Erie Railroad",
+    "Erie Railroad Co. v. Tompkins"
+   ]
+  },
+  {
+   "record": "case.slaughterhouse-cases-1873",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/83/36/",
+   "record_hash": "565c4b540114",
+   "count": 1,
+   "texts": [
+    "slaughterhouse cases"
+   ]
+  },
+  {
+   "record": "case.united-states-v-carolene-products-co-1938",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/304/144/",
+   "record_hash": "b97951741f72",
+   "count": 1,
+   "texts": [
+    "United States v. Carolene Products Co."
+   ]
+  },
+  {
+   "record": "case.wheeling-steel-corp-v-fox-1936",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/298/193/",
+   "record_hash": "40bdc9f83030",
+   "count": 1,
+   "texts": [
+    "Wheeling Steel Corp. v. Fox"
+   ]
+  },
+  {
+   "record": "const.amend.14",
+   "category": "constitution",
+   "url": "https://constitution.congress.gov/constitution/amendment-14/",
+   "record_hash": "2a0e242eb641",
+   "count": 5,
+   "texts": [
+    "14th Amendment"
+   ]
+  },
+  {
+   "record": "const.amend.16",
+   "category": "constitution",
+   "url": "https://constitution.congress.gov/constitution/amendment-16/",
+   "record_hash": "0b2adedeafa5",
+   "count": 2,
+   "texts": [
+    "16th Amendment"
+   ]
+  },
+  {
+   "record": "const.amend.7",
+   "category": "constitution",
+   "url": "https://constitution.congress.gov/constitution/amendment-7/",
+   "record_hash": "f9584c3755d8",
+   "count": 1,
+   "texts": [
+    "Seventh Amendment"
+   ]
+  },
+  {
+   "record": "const.art.1",
+   "category": "constitution",
+   "url": "https://constitution.congress.gov/constitution/article-1/",
+   "record_hash": "026b80afe346",
+   "count": 8,
+   "texts": [
+    "Article I",
+    "Article 1"
+   ]
+  },
+  {
+   "record": "const.art.1.s10",
+   "category": "constitution_clauses",
+   "url": "https://constitution.congress.gov/browse/article-1/section-10/",
+   "record_hash": "8d5672a71a36",
+   "count": 1,
+   "texts": [
+    "Article 1 §10 cl. 1"
+   ]
+  },
+  {
+   "record": "const.art.1.s9.c4",
+   "category": "constitution_clauses",
+   "url": "https://constitution.congress.gov/browse/article-1/section-9/",
+   "record_hash": "1b9e8f307411",
+   "count": 1,
+   "texts": [
+    "Article 1 §9 cl. 2"
+   ]
+  },
+  {
+   "record": "const.art.2",
+   "category": "constitution",
+   "url": "https://constitution.congress.gov/constitution/article-2/",
+   "record_hash": "4609f90a86ab",
+   "count": 2,
+   "texts": [
+    "Article 2"
+   ]
+  },
+  {
+   "record": "const.art.3",
+   "category": "constitution",
+   "url": "https://constitution.congress.gov/constitution/article-3/",
+   "record_hash": "bc481f60db04",
+   "count": 11,
+   "texts": [
+    "Article 3",
+    "Article III"
+   ]
+  },
+  {
+   "record": "const.bill-of-rights",
+   "category": "constitution",
+   "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "record_hash": "0ec9a81f7f42",
+   "count": 8,
+   "texts": [
+    "the Bill of Rights",
+    "Bill of Rights"
+   ]
+  },
+  {
+   "record": "const.declaration-of-independence",
+   "category": "constitution",
+   "url": "https://www.archives.gov/founding-docs/declaration-transcript",
+   "record_hash": "54f2cc705b48",
+   "count": 1,
+   "texts": [
+    "the Declaration of Independence"
+   ]
+  },
+  {
+   "record": "form.1040",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-1040",
+   "record_hash": "56ab8ffa03a9",
+   "count": 1,
+   "texts": [
+    "1040"
+   ]
+  },
+  {
+   "record": "form.56",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-56",
+   "record_hash": "67ee4486c6d1",
+   "count": 1,
+   "texts": [
+    "Form 56"
+   ]
+  },
+  {
+   "record": "usc.title-26",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/26",
+   "record_hash": "2b7354621ec2",
+   "count": 2,
+   "texts": [
+    "Internal Revenue Code",
+    "the Internal Revenue Code"
+   ]
+  }
+ ]
+}

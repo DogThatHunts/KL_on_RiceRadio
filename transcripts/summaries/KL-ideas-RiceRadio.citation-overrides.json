@@ -1,0 +1,7 @@
+{
+  "suppress": [
+    {"text": "Article 1", "url_contains": "constitution/article-1/", "occurrence": 7, "reason": "2026-11-27: 'the Treaty of Verona, pledging in Article 1' is the treaty's own Article 1, not the U.S. Constitution's."}
+  ],
+  "force": [],
+  "notes": "Set 2026-11-27 during the relink exercise (WAYPOINT §0a43)."
+}
