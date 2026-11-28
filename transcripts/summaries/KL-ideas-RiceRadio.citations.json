@@ -3,8 +3,8 @@
  "file": "KL-ideas-RiceRadio.md",
  "project": "kl_riceradio",
  "generated": "2026-11-28",
- "register_version": "5061140",
- "doc_sha256": "2a48e0ebfa48cb0c8ac90b2bf6964dfb1c4f0807660d7b33c9eef012ed98b0bd",
+ "register_version": "81130a8",
+ "doc_sha256": "d5ace55d83bf59072c2bc59ee6cb182934be9c8df9892efd9c73f7cda3f5718b",
  "links": [
   {
    "record": "act.emergency-banking-relief-act",
@@ -27,6 +27,16 @@
    ]
   },
   {
+   "record": "case.colgate-v-harvey-1935",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/296/404/",
+   "record_hash": "fe2a174e8772",
+   "count": 2,
+   "texts": [
+    "Colgate v. Harvey"
+   ]
+  },
+  {
    "record": "case.erie-railroad-co-v-tompkins-1938",
    "category": "cases",
    "url": "https://supreme.justia.com/cases/federal/us/304/64/",
@@ -38,13 +48,54 @@
    ]
   },
   {
+   "record": "case.jones-v-temmer-1993",
+   "category": "cases",
+   "url": "https://law.justia.com/cases/federal/district-courts/FSupp/829/1226/1876934/",
+   "record_hash": "a600f298cbab",
+   "count": 1,
+   "texts": [
+    "Jones v. Temmer"
+   ]
+  },
+  {
+   "record": "case.maxwell-v-dow-1900",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/176/581/",
+   "record_hash": "ddaf4a123645",
+   "count": 1,
+   "texts": [
+    "Maxwell v. Dow"
+   ]
+  },
+  {
    "record": "case.slaughterhouse-cases-1873",
    "category": "cases",
    "url": "https://supreme.justia.com/cases/federal/us/83/36/",
    "record_hash": "565c4b540114",
+   "count": 4,
+   "texts": [
+    "Slaughterhouse Cases",
+    "slaughterhouse cases"
+   ]
+  },
+  {
+   "record": "case.swift-v-tyson-1842",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/41/1/",
+   "record_hash": "461c17f910b4",
    "count": 1,
    "texts": [
-    "slaughterhouse cases"
+    "Swift v. Tyson"
+   ]
+  },
+  {
+   "record": "case.twining-v-new-jersey-1908",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/211/78/",
+   "record_hash": "05782a7bd82b",
+   "count": 1,
+   "texts": [
+    "Twining v. New Jersey"
    ]
   },
   {
@@ -55,6 +106,17 @@
    "count": 1,
    "texts": [
     "United States v. Carolene Products Co."
+   ]
+  },
+  {
+   "record": "case.united-states-v-cruikshank-1875",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/92/542/",
+   "record_hash": "746043c1fe03",
+   "count": 2,
+   "texts": [
+    "U.S. v. Cruikshank",
+    "United States v. Cruikshank"
    ]
   },
   {

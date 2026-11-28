@@ -213,6 +213,15 @@ name anywhere in the 14 transcripts.
 
 ---
 
+## Cited but not linked
+
+Citations KL makes that the page deliberately leaves without an outside link, each with the reason. A reader's link
+to one of these comes here. Kept in step with the register's triage list (`_citation-register/pending/TRIAGE.md`).
+
+| Citation | As KL says it | Files | Why it is not linked |
+|---|---|---|---|
+| <a id="canon-3228"></a>**"Canon 3228"** (Roman / canon law) | "the title of your presumption is a Roman law, Canon 3228" ("Yes") | 10 (1849.8s) | No such canon could be found (checked 2026-11-28). The 1917 Code of Canon Law runs to canon 2414 and the 1983 Code to canon 1752, so neither has a canon 3228. Roman civil law (the *Corpus Juris Civilis*) is not numbered in canons. Left unlinked rather than pointed at something it isn't. |
+
 ## Conflicts noted
 
 No two RiceRadio transcripts contradicted each other on the same citation's name,
