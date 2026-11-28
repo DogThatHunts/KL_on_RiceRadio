@@ -3,9 +3,21 @@
  "file": "KL-ideas-RiceRadio.md",
  "project": "kl_riceradio",
  "generated": "2026-11-28",
- "register_version": "81130a8",
- "doc_sha256": "d93f2b362fc62adb36e42a0bb4b9d412a65ee51f18093d7fc29aff2179195ca2",
+ "register_version": "2aced95",
+ "doc_sha256": "71ea454fd7933b5e4ea845d4360316e8b8f15ab676e16dfbb35a72e771bbc44b",
  "links": [
+  {
+   "record": "act.buck-act",
+   "category": "acts_of_congress",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-54/pdf/STATUTE-54-Pg1059.pdf",
+   "record_hash": "121d11d5a98c",
+   "count": 4,
+   "texts": [
+    "the Buck Act",
+    "1940 Buck Act",
+    "the Buck Act of 1940"
+   ]
+  },
   {
    "record": "act.emergency-banking-relief-act",
    "category": "acts_of_congress",
@@ -24,6 +36,18 @@
    "count": 2,
    "texts": [
     "Federal Reserve Act"
+   ]
+  },
+  {
+   "record": "act.trading-with-the-enemy-act",
+   "category": "acts_of_congress",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-40/pdf/STATUTE-40-Pg411.pdf",
+   "record_hash": "f791f9ad0fae",
+   "count": 10,
+   "texts": [
+    "Trading with the Enemy Act",
+    "the trading with the enemy act",
+    "the Trading with the Enemy Act"
    ]
   },
   {
@@ -237,6 +261,16 @@
    ]
   },
   {
+   "record": "eo.lincoln-habeas-corpus-1861",
+   "category": "executive_orders",
+   "url": "https://www.presidency.ucsb.edu/documents/executive-order-authorizing-general-winfield-scott-suspend-the-writ-habeas-corpus",
+   "record_hash": "b94bd4e0a66e",
+   "count": 1,
+   "texts": [
+    "Lincoln's 1861 habeas corpus suspension"
+   ]
+  },
+  {
    "record": "form.1040",
    "category": "irs_forms",
    "url": "https://www.irs.gov/forms-pubs/about-form-1040",
@@ -258,6 +292,49 @@
    ]
   },
   {
+   "record": "fstat.cestui-que-vie-act",
+   "category": "foreign_statutes",
+   "url": "https://www.legislation.gov.uk/aep/Cha2/18-19/11",
+   "record_hash": "cb1c0dcd88e4",
+   "count": 2,
+   "texts": [
+    "1666 Cestui Que Vie Act",
+    "England's Cestui Que Vie Act"
+   ]
+  },
+  {
+   "record": "proc.2039",
+   "category": "presidential_proclamations",
+   "url": "https://www.presidency.ucsb.edu/documents/proclamation-2039-bank-holiday-march-6-9-1933-inclusive",
+   "record_hash": "75f7fdeaca8b",
+   "count": 1,
+   "texts": [
+    "Proclamation 2039"
+   ]
+  },
+  {
+   "record": "proc.2040",
+   "category": "presidential_proclamations",
+   "url": "https://www.presidency.ucsb.edu/documents/proclamation-2040-continuing-force-the-bank-holiday-proclamation-march-6-1933",
+   "record_hash": "e9b992ba5a75",
+   "count": 2,
+   "texts": [
+    "Proclamation 2040",
+    "proclamation 2040"
+   ]
+  },
+  {
+   "record": "proc.2914",
+   "category": "presidential_proclamations",
+   "url": "https://www.presidency.ucsb.edu/documents/proclamation-2914-proclaiming-the-existence-national-emergency",
+   "record_hash": "cdbc51a4ca44",
+   "count": 2,
+   "texts": [
+    "Truman's Proclamation 2914",
+    "Proclamation 2914"
+   ]
+  },
+  {
    "record": "sec.canons-and-decrees-of-the-council-of-trent",
    "category": "secondary_authorities",
    "url": "https://history.hanover.edu/texts/trent.htm",
@@ -265,6 +342,48 @@
    "count": 1,
    "texts": [
     "Treaty of Trent"
+   ]
+  },
+  {
+   "record": "sec.dod-law-of-war-manual",
+   "category": "secondary_authorities",
+   "url": "https://media.defense.gov/2023/Jul/31/2003271432/-1/-1/0/DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-%20JULY%202023.PDF",
+   "record_hash": "553adbd04312",
+   "count": 1,
+   "texts": [
+    "DoD Law of War Manual"
+   ]
+  },
+  {
+   "record": "sec.lieber-code",
+   "category": "secondary_authorities",
+   "url": "https://avalon.law.yale.edu/19th_century/lieber.asp",
+   "record_hash": "abdb58cbdff5",
+   "count": 5,
+   "texts": [
+    "the Lieber Code",
+    "Lieber Code"
+   ]
+  },
+  {
+   "record": "sec.senate-report-93-549",
+   "category": "secondary_authorities",
+   "url": "https://archive.org/details/senate-report-93-549",
+   "record_hash": "cf03bd5a88f5",
+   "count": 2,
+   "texts": [
+    "Senator Frank Church's 1973 congressional report",
+    "Senate Report 93-549"
+   ]
+  },
+  {
+   "record": "sec.the-great-taking",
+   "category": "secondary_authorities",
+   "url": "https://thegreattaking.com/read-online-or-download",
+   "record_hash": "3210b0e6fe45",
+   "count": 3,
+   "texts": [
+    "The Great Taking"
    ]
   },
   {
