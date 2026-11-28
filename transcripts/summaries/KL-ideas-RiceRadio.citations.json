@@ -3,8 +3,8 @@
  "file": "KL-ideas-RiceRadio.md",
  "project": "kl_riceradio",
  "generated": "2026-11-27",
- "register_version": "b63d365",
- "doc_sha256": "672f733937eebd115709a6bbd3ffa716e7f362f37b22527a016bdcb6c4c0a7f2",
+ "register_version": "77c274a",
+ "doc_sha256": "97b6ceea31298fd3a6cdf4ba3c57348021425c1347ee4607e598f150842fdda6",
  "links": [
   {
    "record": "act.emergency-banking-relief-act",
@@ -188,6 +188,27 @@
    "count": 1,
    "texts": [
     "Form 56"
+   ]
+  },
+  {
+   "record": "sec.canons-and-decrees-of-the-council-of-trent",
+   "category": "secondary_authorities",
+   "url": "https://history.hanover.edu/texts/trent.htm",
+   "record_hash": "c7ea303b3428",
+   "count": 1,
+   "texts": [
+    "Treaty of Trent"
+   ]
+  },
+  {
+   "record": "treaty.secret-treaty-of-verona",
+   "category": "treaties",
+   "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1916-pt7-v53/pdf/GPO-CRECB-1916-pt7-v53-9-1.pdf#page=9",
+   "record_hash": "62cb6e6e2ee6",
+   "count": 3,
+   "texts": [
+    "Treaty of Verona",
+    "Article 1"
    ]
   },
   {
