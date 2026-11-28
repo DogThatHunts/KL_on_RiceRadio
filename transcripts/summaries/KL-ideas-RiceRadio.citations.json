@@ -4,14 +4,14 @@
  "project": "kl_riceradio",
  "generated": "2026-11-28",
  "register_version": "81130a8",
- "doc_sha256": "d5ace55d83bf59072c2bc59ee6cb182934be9c8df9892efd9c73f7cda3f5718b",
+ "doc_sha256": "d93f2b362fc62adb36e42a0bb4b9d412a65ee51f18093d7fc29aff2179195ca2",
  "links": [
   {
    "record": "act.emergency-banking-relief-act",
    "category": "acts_of_congress",
    "url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1.pdf",
    "record_hash": "80477fe03c9c",
-   "count": 1,
+   "count": 2,
    "texts": [
     "the Emergency Banking Relief Act"
    ]
@@ -21,7 +21,7 @@
    "category": "acts_of_congress",
    "url": "https://www.federalreserve.gov/aboutthefed/fract.htm",
    "record_hash": "a3b5a60bb9f0",
-   "count": 1,
+   "count": 2,
    "texts": [
     "Federal Reserve Act"
    ]
@@ -134,9 +134,10 @@
    "category": "constitution",
    "url": "https://constitution.congress.gov/constitution/amendment-14/",
    "record_hash": "2a0e242eb641",
-   "count": 5,
+   "count": 12,
    "texts": [
-    "14th Amendment"
+    "14th Amendment",
+    "14th amendment"
    ]
   },
   {
@@ -144,7 +145,7 @@
    "category": "constitution",
    "url": "https://constitution.congress.gov/constitution/amendment-16/",
    "record_hash": "0b2adedeafa5",
-   "count": 2,
+   "count": 3,
    "texts": [
     "16th Amendment"
    ]
@@ -164,7 +165,7 @@
    "category": "constitution",
    "url": "https://constitution.congress.gov/constitution/article-1/",
    "record_hash": "026b80afe346",
-   "count": 8,
+   "count": 9,
    "texts": [
     "Article I",
     "Article 1"
@@ -175,7 +176,7 @@
    "category": "constitution_clauses",
    "url": "https://constitution.congress.gov/browse/article-1/section-10/",
    "record_hash": "8d5672a71a36",
-   "count": 1,
+   "count": 2,
    "texts": [
     "Article 1 §10 cl. 1"
    ]
@@ -185,7 +186,7 @@
    "category": "constitution_clauses",
    "url": "https://constitution.congress.gov/browse/article-1/section-9/",
    "record_hash": "1b9e8f307411",
-   "count": 1,
+   "count": 2,
    "texts": [
     "Article 1 §9 cl. 2"
    ]
@@ -205,10 +206,11 @@
    "category": "constitution",
    "url": "https://constitution.congress.gov/constitution/article-3/",
    "record_hash": "bc481f60db04",
-   "count": 11,
+   "count": 16,
    "texts": [
     "Article 3",
-    "Article III"
+    "Article III",
+    "article 3"
    ]
   },
   {
@@ -216,10 +218,12 @@
    "category": "constitution",
    "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
    "record_hash": "0ec9a81f7f42",
-   "count": 8,
+   "count": 14,
    "texts": [
     "the Bill of Rights",
-    "Bill of Rights"
+    "bill of rights",
+    "Bill of Rights",
+    "the bill of rights"
    ]
   },
   {
@@ -247,9 +251,10 @@
    "category": "irs_forms",
    "url": "https://www.irs.gov/forms-pubs/about-form-56",
    "record_hash": "67ee4486c6d1",
-   "count": 1,
+   "count": 3,
    "texts": [
-    "Form 56"
+    "Form 56",
+    "form 56"
    ]
   },
   {

@@ -1,4 +1,5 @@
 {
+  "repeat_scope": "bullet",
   "suppress": [
     {
       "text": "Article 1",
@@ -15,5 +16,5 @@
       "reason": "2026-11-27: 'the Treaty of Verona, pledging in Article 1' is the treaty's Article 1; the Congressional Record page (6781) prints it. Pairs with the suppress rule above."
     }
   ],
-  "notes": "Set 2026-11-27 during the relink exercise (WAYPOINT §0a43); force added once the treaties record was merged (register 77c274a). 2026-11-28: occurrence renumbered 7/4 -> 12/12; it now counts every mention of the phrase, linked or not (cite_cli task 0)."
+  "notes": "Set 2026-11-27 during the relink exercise (WAYPOINT §0a43); force added once the treaties record was merged (register 77c274a). 2026-11-28: occurrence renumbered 7/4 -> 12/12; it now counts every mention of the phrase, linked or not (cite_cli task 0). 2026-11-28: repeat_scope 'bullet' (user: link a citation once per bullet, not once per section)."
 }
