@@ -3,17 +3,17 @@
     {
       "text": "Article 1",
       "url_contains": "constitution/article-1/",
-      "occurrence": 7,
+      "occurrence": 12,
       "reason": "2026-11-27: 'the Treaty of Verona, pledging in Article 1' is the treaty's own Article 1, not the U.S. Constitution's."
     }
   ],
   "force": [
     {
       "text": "Article 1",
-      "occurrence": 4,
+      "occurrence": 12,
       "record_id": "treaty.secret-treaty-of-verona",
       "reason": "2026-11-27: 'the Treaty of Verona, pledging in Article 1' is the treaty's Article 1; the Congressional Record page (6781) prints it. Pairs with the suppress rule above."
     }
   ],
-  "notes": "Set 2026-11-27 during the relink exercise (WAYPOINT §0a43); force added once the treaties record was merged (register 77c274a)."
+  "notes": "Set 2026-11-27 during the relink exercise (WAYPOINT §0a43); force added once the treaties record was merged (register 77c274a). 2026-11-28: occurrence renumbered 7/4 -> 12/12; it now counts every mention of the phrase, linked or not (cite_cli task 0)."
 }
