@@ -3,8 +3,8 @@
  "file": "KL-ideas-RiceRadio.md",
  "project": "kl_riceradio",
  "generated": "2026-11-28",
- "register_version": "99131b8",
- "doc_sha256": "572fce51d1342810c99b79d99d74d3cb6a49f65c6fbf46d95e73af33347ff7c2",
+ "register_version": "75d8d43",
+ "doc_sha256": "7c2258b04ac51ecac8fa07767fee1b1a02c7aeac342532c0f408ec61d0688cb6",
  "links": [
   {
    "record": "act.bank-of-the-united-states-act-1791",
@@ -49,6 +49,16 @@
    "count": 2,
    "texts": [
     "Federal Reserve Act"
+   ]
+  },
+  {
+   "record": "act.organic-act-of-1871",
+   "category": "acts_of_congress",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-16/pdf/STATUTE-16-Pg419.pdf",
+   "record_hash": "4482a22ed2ed",
+   "count": 1,
+   "texts": [
+    "16 Stat. 419"
    ]
   },
   {
@@ -153,6 +163,17 @@
    "count": 1,
    "texts": [
     "Miloszewski v. Sears"
+   ]
+  },
+  {
+   "record": "case.ortiz-v-united-states-2018",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/585/16-1423/",
+   "record_hash": "eb4cdff749e2",
+   "count": 2,
+   "texts": [
+    "U.S. v. Ortiz",
+    "ortiz case"
    ]
   },
   {
@@ -305,8 +326,9 @@
    "category": "constitution",
    "url": "https://constitution.congress.gov/constitution/article-1/",
    "record_hash": "026b80afe346",
-   "count": 9,
+   "count": 10,
    "texts": [
+    "1",
     "Article I",
     "Article 1"
    ]
@@ -336,8 +358,9 @@
    "category": "constitution",
    "url": "https://constitution.congress.gov/constitution/article-2/",
    "record_hash": "4609f90a86ab",
-   "count": 2,
+   "count": 3,
    "texts": [
+    "2",
     "Article 2"
    ]
   },
@@ -346,9 +369,10 @@
    "category": "constitution",
    "url": "https://constitution.congress.gov/constitution/article-3/",
    "record_hash": "bc481f60db04",
-   "count": 17,
+   "count": 18,
    "texts": [
     "Article 3",
+    "Article Three",
     "Article III",
     "Article three courts",
     "article 3"
@@ -423,8 +447,9 @@
    "category": "foreign_statutes",
    "url": "https://www.legislation.gov.uk/aep/Cha2/18-19/11",
    "record_hash": "cb1c0dcd88e4",
-   "count": 2,
+   "count": 3,
    "texts": [
+    "Cestui Que Vie",
     "1666 Cestui Que Vie Act",
     "England's Cestui Que Vie Act"
    ]
@@ -444,9 +469,10 @@
    "category": "presidential_proclamations",
    "url": "https://www.presidency.ucsb.edu/documents/proclamation-2039-bank-holiday-march-6-9-1933-inclusive",
    "record_hash": "75f7fdeaca8b",
-   "count": 1,
+   "count": 2,
    "texts": [
-    "Proclamation 2039"
+    "Proclamation 2039",
+    "2039"
    ]
   },
   {
@@ -454,10 +480,11 @@
    "category": "presidential_proclamations",
    "url": "https://www.presidency.ucsb.edu/documents/proclamation-2040-continuing-force-the-bank-holiday-proclamation-march-6-1933",
    "record_hash": "e9b992ba5a75",
-   "count": 2,
+   "count": 3,
    "texts": [
     "Proclamation 2040",
-    "proclamation 2040"
+    "proclamation 2040",
+    "2040"
    ]
   },
   {
@@ -469,6 +496,27 @@
    "texts": [
     "Truman's Proclamation 2914",
     "Proclamation 2914"
+   ]
+  },
+  {
+   "record": "sec.american-citizens-manual-of-reference-1840",
+   "category": "secondary_authorities",
+   "url": "https://archive.org/details/americancitizens00hadl",
+   "record_hash": "8c1a99c7b054",
+   "count": 1,
+   "texts": [
+    "American Citizens Manual of Reference"
+   ]
+  },
+  {
+   "record": "sec.blacks-law-dictionary-2nd-ed-1910",
+   "category": "secondary_authorities",
+   "url": "https://archive.org/details/blacks-law-dictionary-2nd-edition-1910",
+   "record_hash": "a8a749e76a50",
+   "count": 2,
+   "texts": [
+    "Black's law",
+    "Black's Law 2nd ed."
    ]
   },
   {
@@ -502,6 +550,16 @@
    ]
   },
   {
+   "record": "sec.cong-rec-1967-06-13-p15641",
+   "category": "secondary_authorities",
+   "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt12/pdf/GPO-CRECB-1967-pt12-2-1.pdf#page=105",
+   "record_hash": "e646d8a03c77",
+   "count": 1,
+   "texts": [
+    "Congressional Record, June 13, 1967"
+   ]
+  },
+  {
    "record": "sec.corpus-juris-civilis",
    "category": "secondary_authorities",
    "url": "https://www.uwyo.edu/lawlib/blume-justinian/",
@@ -519,6 +577,16 @@
    "count": 1,
    "texts": [
     "Corpus Juris Secundum"
+   ]
+  },
+  {
+   "record": "sec.documents-of-the-american-revolution",
+   "category": "secondary_authorities",
+   "url": "https://archive.org/details/documentsofameri0000grea",
+   "record_hash": "423a087a1b30",
+   "count": 1,
+   "texts": [
+    "The Documents of Revolution"
    ]
   },
   {
@@ -556,11 +624,12 @@
    "record": "sec.lieber-code",
    "category": "secondary_authorities",
    "url": "https://avalon.law.yale.edu/19th_century/lieber.asp",
-   "record_hash": "abdb58cbdff5",
-   "count": 5,
+   "record_hash": "8ce83e00d41f",
+   "count": 6,
    "texts": [
     "the Lieber Code",
-    "Lieber Code"
+    "Lieber Code",
+    "Lever Code"
    ]
   },
   {
@@ -588,7 +657,7 @@
    "category": "secondary_authorities",
    "url": "https://archive.org/details/senate-report-93-549",
    "record_hash": "cf03bd5a88f5",
-   "count": 2,
+   "count": 3,
    "texts": [
     "Senator Frank Church's 1973 congressional report",
     "Senate Report 93-549"
@@ -635,6 +704,16 @@
    ]
   },
   {
+   "record": "sstat.dc-code-7-201-2012",
+   "category": "state_statutes",
+   "url": "https://law.justia.com/codes/district-of-columbia/2012/division-i/title-7/subtitle-a/chapter-2/section-7-201.html",
+   "record_hash": "b987542ae841",
+   "count": 1,
+   "texts": [
+    "D.C. Code §7-201"
+   ]
+  },
+  {
    "record": "treaty.secret-treaty-of-verona",
    "category": "treaties",
    "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1916-pt7-v53/pdf/GPO-CRECB-1916-pt7-v53-9-1.pdf#page=9",
@@ -661,9 +740,11 @@
    "category": "usc_sections",
    "url": "https://www.law.cornell.edu/uscode/text/26",
    "record_hash": "2b7354621ec2",
-   "count": 2,
+   "count": 4,
    "texts": [
     "Internal Revenue Code",
+    "IRS code",
+    "26 U.S.C.",
     "the Internal Revenue Code"
    ]
   }
