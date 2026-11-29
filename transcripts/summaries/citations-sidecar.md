@@ -221,6 +221,8 @@ to one of these comes here. Kept in step with the register's triage list (`_cita
 | Citation | As KL says it | Files | Why it is not linked |
 |---|---|---|---|
 | <a id="canon-3228"></a>**"Canon 3228"** (Roman / canon law) | "the title of your presumption is a Roman law, Canon 3228" ("Yes") | 10 (1849.8s) | No such canon could be found (checked 2026-11-28). The 1917 Code of Canon Law runs to canon 2414 and the 1983 Code to canon 1752, so neither has a canon 3228. Roman civil law (the *Corpus Juris Civilis*) is not numbered in canons. Left unlinked rather than pointed at something it isn't. |
+| <a id="cooper-89-109"></a>**U.S. v. Austin Gary Cooper** (S.D. Fla. 1989, case no. 89-109, Judge "Hulver") | "U.S. versus Austin Gary Cooper, case number 89-109" | 02 | No opinion, docket entry or other record of this case could be found online (checked 2026-11-11 and 2026-11-28; triage holds it as "no opinion found"). A district-court criminal case from 1989 may exist only on paper; PACER does not reach that far back for S.D. Fla. Left unlinked. |
+| <a id="wind-v-doj"></a>**Wind v. Department of Justice** | "the wind versus the department of justice" | 09 (2313.5s) | No case by this name could be found (checked 2026-11-28). KL ties it to the *Art of Passing the Buck* trust books, which the DOJ and IRS "tried to take ... and find them guilty". That matches *United States v. Wycoff* (C.D. Cal. No. 2:10-cv-05856), the DOJ Tax Division's suit against that book's authors, Gwenn Wycoff and Frank Ozak. It ended in a stipulated permanent injunction barring them from forming trusts, so the record contradicts KL's "very successful in defending themselves". Lead found by search, not yet opened; left unlinked until checked. |
 
 ## Conflicts noted
 

@@ -4,15 +4,16 @@
  "project": "kl_riceradio",
  "generated": "2026-11-28",
  "register_version": "2aced95",
- "doc_sha256": "71ea454fd7933b5e4ea845d4360316e8b8f15ab676e16dfbb35a72e771bbc44b",
+ "doc_sha256": "6255e7e6393cc98873ce1ef0b485a773423b1ccf8a558b1bce6cdd4ae360532c",
  "links": [
   {
    "record": "act.buck-act",
    "category": "acts_of_congress",
    "url": "https://www.govinfo.gov/content/pkg/STATUTE-54/pdf/STATUTE-54-Pg1059.pdf",
    "record_hash": "121d11d5a98c",
-   "count": 4,
+   "count": 8,
    "texts": [
+    "Buck Act (1940)",
     "the Buck Act",
     "1940 Buck Act",
     "the Buck Act of 1940"
@@ -51,6 +52,16 @@
    ]
   },
   {
+   "record": "case.cohens-v-virginia-1821",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/19/264/",
+   "record_hash": "f04e5d719ab4",
+   "count": 1,
+   "texts": [
+    "Cohens/Collins v. Virginia"
+   ]
+  },
+  {
    "record": "case.colgate-v-harvey-1935",
    "category": "cases",
    "url": "https://supreme.justia.com/cases/federal/us/296/404/",
@@ -58,6 +69,17 @@
    "count": 2,
    "texts": [
     "Colgate v. Harvey"
+   ]
+  },
+  {
+   "record": "case.dred-scott-v-sandford-1857",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/60/393/",
+   "record_hash": "4393df6b006b",
+   "count": 2,
+   "texts": [
+    "Dred Scott",
+    "notes"
    ]
   },
   {
@@ -69,6 +91,26 @@
    "texts": [
     "Erie Railroad",
     "Erie Railroad Co. v. Tompkins"
+   ]
+  },
+  {
+   "record": "case.hague-v-committee-for-industrial-organization-1939",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/307/496/",
+   "record_hash": "290fed26b09a",
+   "count": 1,
+   "texts": [
+    "Hague v. CIO"
+   ]
+  },
+  {
+   "record": "case.hooven-and-allison-co-v-evatt-1945",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/324/652/",
+   "record_hash": "f16e0303deda",
+   "count": 1,
+   "texts": [
+    "Hooven & Allison v. Evatt"
    ]
   },
   {
@@ -89,6 +131,37 @@
    "count": 1,
    "texts": [
     "Maxwell v. Dow"
+   ]
+  },
+  {
+   "record": "case.miloszewski-v-sears-roebuck-and-co-1972",
+   "category": "cases",
+   "url": "https://law.justia.com/cases/federal/district-courts/FSupp/346/119/1879037/",
+   "record_hash": "d4677bd77a30",
+   "count": 1,
+   "texts": [
+    "Miloszewski v. Sears"
+   ]
+  },
+  {
+   "record": "case.puerto-rico-v-sanchez-valle-2016",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/579/15-108/",
+   "record_hash": "01820ff8f5fc",
+   "count": 1,
+   "texts": [
+    "Puerto Rico v. Sanchez Valle"
+   ]
+  },
+  {
+   "record": "case.santa-clara-county-v-southern-pacific-railroad-co-1886",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/118/394/",
+   "record_hash": "c5aaf975cdd7",
+   "count": 3,
+   "texts": [
+    "Santa Clara County v. Southern Pacific Railroad",
+    "Santa Clara Cty. v. S. Pac. R.R."
    ]
   },
   {
@@ -123,6 +196,16 @@
    ]
   },
   {
+   "record": "case.united-states-v-bevans-1818",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/16/336/",
+   "record_hash": "d6faca9f8a22",
+   "count": 1,
+   "texts": [
+    "U.S. v. Bevins"
+   ]
+  },
+  {
    "record": "case.united-states-v-carolene-products-co-1938",
    "category": "cases",
    "url": "https://supreme.justia.com/cases/federal/us/304/144/",
@@ -141,6 +224,16 @@
    "texts": [
     "U.S. v. Cruikshank",
     "United States v. Cruikshank"
+   ]
+  },
+  {
+   "record": "case.united-states-v-susan-b-anthony-1873",
+   "category": "cases",
+   "url": "https://law.resource.org/pub/us/case/reporter/F.Cas/0024.f.cas/0024.f.cas.0829.pdf",
+   "record_hash": "18b30949983d",
+   "count": 2,
+   "texts": [
+    "U.S. v. Anthony"
    ]
   },
   {
