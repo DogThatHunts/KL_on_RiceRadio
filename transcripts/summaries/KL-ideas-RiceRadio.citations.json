@@ -4,7 +4,7 @@
  "project": "kl_riceradio",
  "generated": "2026-11-28",
  "register_version": "99131b8",
- "doc_sha256": "b70759df061a89ddc1e7ae77c658cbf9d1d9da004feff463caf463732a92f9e3",
+ "doc_sha256": "572fce51d1342810c99b79d99d74d3cb6a49f65c6fbf46d95e73af33347ff7c2",
  "links": [
   {
    "record": "act.bank-of-the-united-states-act-1791",
@@ -34,9 +34,11 @@
    "category": "acts_of_congress",
    "url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1.pdf",
    "record_hash": "80477fe03c9c",
-   "count": 2,
+   "count": 6,
    "texts": [
-    "the Emergency Banking Relief Act"
+    "the Emergency Banking Relief Act",
+    "War Powers Act of March 9th, 1933",
+    "Emergency Banking Act"
    ]
   },
   {
@@ -54,7 +56,7 @@
    "category": "acts_of_congress",
    "url": "https://www.govinfo.gov/content/pkg/STATUTE-40/pdf/STATUTE-40-Pg411.pdf",
    "record_hash": "f791f9ad0fae",
-   "count": 10,
+   "count": 11,
    "texts": [
     "Trading with the Enemy Act",
     "the trading with the enemy act",
