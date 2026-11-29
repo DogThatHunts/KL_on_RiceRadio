@@ -3,9 +3,19 @@
  "file": "KL-ideas-RiceRadio.md",
  "project": "kl_riceradio",
  "generated": "2026-11-28",
- "register_version": "2aced95",
- "doc_sha256": "6255e7e6393cc98873ce1ef0b485a773423b1ccf8a558b1bce6cdd4ae360532c",
+ "register_version": "99131b8",
+ "doc_sha256": "b70759df061a89ddc1e7ae77c658cbf9d1d9da004feff463caf463732a92f9e3",
  "links": [
+  {
+   "record": "act.bank-of-the-united-states-act-1791",
+   "category": "acts_of_congress",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-1/pdf/STATUTE-1-Pg191-4.pdf",
+   "record_hash": "412d52991753",
+   "count": 2,
+   "texts": [
+    "First Bank of the United States"
+   ]
+  },
   {
    "record": "act.buck-act",
    "category": "acts_of_congress",
@@ -179,10 +189,11 @@
    "record": "case.swift-v-tyson-1842",
    "category": "cases",
    "url": "https://supreme.justia.com/cases/federal/us/41/1/",
-   "record_hash": "461c17f910b4",
-   "count": 1,
+   "record_hash": "7dcb4e544e03",
+   "count": 2,
    "texts": [
-    "Swift v. Tyson"
+    "Swift v. Tyson",
+    "Swift versus Tyson"
    ]
   },
   {
@@ -224,6 +235,16 @@
    "texts": [
     "U.S. v. Cruikshank",
     "United States v. Cruikshank"
+   ]
+  },
+  {
+   "record": "case.united-states-v-slater-1982",
+   "category": "cases",
+   "url": "https://www.courtlistener.com/opinion/1431982/united-states-v-slater/",
+   "record_hash": "a9fefe8844ca",
+   "count": 2,
+   "texts": [
+    "U.S. v. Slater"
    ]
   },
   {
@@ -323,10 +344,11 @@
    "category": "constitution",
    "url": "https://constitution.congress.gov/constitution/article-3/",
    "record_hash": "bc481f60db04",
-   "count": 16,
+   "count": 17,
    "texts": [
     "Article 3",
     "Article III",
+    "Article three courts",
     "article 3"
    ]
   },
@@ -385,6 +407,16 @@
    ]
   },
   {
+   "record": "form.w-8ben",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-w-8-ben",
+   "record_hash": "16a1c3576aa4",
+   "count": 1,
+   "texts": [
+    "\"WBN\""
+   ]
+  },
+  {
    "record": "fstat.cestui-que-vie-act",
    "category": "foreign_statutes",
    "url": "https://www.legislation.gov.uk/aep/Cha2/18-19/11",
@@ -393,6 +425,16 @@
    "texts": [
     "1666 Cestui Que Vie Act",
     "England's Cestui Que Vie Act"
+   ]
+  },
+  {
+   "record": "fstat.judicature-act-of-1875",
+   "category": "foreign_statutes",
+   "url": "https://archive.org/details/supremecourtofju00wils",
+   "record_hash": "e44c32a88e78",
+   "count": 1,
+   "texts": [
+    "Judicature Act of 1875"
    ]
   },
   {
@@ -438,6 +480,46 @@
    ]
   },
   {
+   "record": "sec.chase-allan-shooting-2023",
+   "category": "secondary_authorities",
+   "url": "https://www.sltrib.com/news/2023/09/13/farmington-police-shooting/",
+   "record_hash": "f1762c0291e0",
+   "count": 1,
+   "texts": [
+    "Chase Allen case"
+   ]
+  },
+  {
+   "record": "sec.concession-of-england-to-the-pope-1213",
+   "category": "secondary_authorities",
+   "url": "https://sourcebooks.web.fordham.edu/source/john1a.asp",
+   "record_hash": "8242630295e9",
+   "count": 2,
+   "texts": [
+    "Holy Alliance"
+   ]
+  },
+  {
+   "record": "sec.corpus-juris-civilis",
+   "category": "secondary_authorities",
+   "url": "https://www.uwyo.edu/lawlib/blume-justinian/",
+   "record_hash": "0b49eca52fed",
+   "count": 1,
+   "texts": [
+    "Justinian's Corpus Juris"
+   ]
+  },
+  {
+   "record": "sec.corpus-juris-secundum",
+   "category": "secondary_authorities",
+   "url": "https://store.legal.thomsonreuters.com/en-us/products/corpus-juris-secundum-22023000",
+   "record_hash": "6f124a35789a",
+   "count": 1,
+   "texts": [
+    "Corpus Juris Secundum"
+   ]
+  },
+  {
    "record": "sec.dod-law-of-war-manual",
    "category": "secondary_authorities",
    "url": "https://media.defense.gov/2023/Jul/31/2003271432/-1/-1/0/DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-%20JULY%202023.PDF",
@@ -445,6 +527,27 @@
    "count": 1,
    "texts": [
     "DoD Law of War Manual"
+   ]
+  },
+  {
+   "record": "sec.etsi-carissimus-1215",
+   "category": "secondary_authorities",
+   "url": "https://www.bl.uk/stories/blogs/posts/shameful-and-demeaning-the-annulment-of-magna-carta",
+   "record_hash": "bd910e37ac4a",
+   "count": 1,
+   "texts": [
+    "the Pope declared the Magna Carta null and void"
+   ]
+  },
+  {
+   "record": "sec.jurisdictionary",
+   "category": "secondary_authorities",
+   "url": "https://jurisdictionary.com/",
+   "record_hash": "494af31e935f",
+   "count": 2,
+   "texts": [
+    "Dr. Graves' law course",
+    "Dr. Graves law course"
    ]
   },
   {
@@ -456,6 +559,26 @@
    "texts": [
     "the Lieber Code",
     "Lieber Code"
+   ]
+  },
+  {
+   "record": "sec.magna-carta-1215",
+   "category": "secondary_authorities",
+   "url": "https://magnacarta.cmp.uea.ac.uk/read/magna_carta_1215/!all",
+   "record_hash": "fa0c8b3c5a87",
+   "count": 2,
+   "texts": [
+    "the Magna Carta"
+   ]
+  },
+  {
+   "record": "sec.rescript-ior-2022",
+   "category": "secondary_authorities",
+   "url": "https://www.vaticannews.va/en/pope/news/2022-08/pope-francis-ior-holy-see-rescript-movable-property.html",
+   "record_hash": "6801830697ed",
+   "count": 1,
+   "texts": [
+    "Vatican directive moving Catholic-institution funds to the Vatican Bank"
    ]
   },
   {
@@ -480,14 +603,55 @@
    ]
   },
   {
+   "record": "sec.ucc-1-financing-statement",
+   "category": "secondary_authorities",
+   "url": "https://www.law.cornell.edu/ucc/9/9-502",
+   "record_hash": "2735df4a417b",
+   "count": 2,
+   "texts": [
+    "UCC-1"
+   ]
+  },
+  {
+   "record": "sec.unam-sanctam-1302",
+   "category": "secondary_authorities",
+   "url": "https://www.papalencyclicals.net/bon08/b8unam.htm",
+   "record_hash": "e0d7111317df",
+   "count": 3,
+   "texts": [
+    "Unam Sanctam"
+   ]
+  },
+  {
+   "record": "sec.von-reitz-act-of-expatriation",
+   "category": "secondary_authorities",
+   "url": "https://annavonreitz.com/basicforms.pdf",
+   "record_hash": "82bdb485e287",
+   "count": 1,
+   "texts": [
+    "Act of Expatriation"
+   ]
+  },
+  {
    "record": "treaty.secret-treaty-of-verona",
    "category": "treaties",
    "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1916-pt7-v53/pdf/GPO-CRECB-1916-pt7-v53-9-1.pdf#page=9",
    "record_hash": "62cb6e6e2ee6",
-   "count": 3,
+   "count": 4,
    "texts": [
     "Treaty of Verona",
     "Article 1"
+   ]
+  },
+  {
+   "record": "treaty.treaty-of-paris-1783",
+   "category": "treaties",
+   "url": "https://www.archives.gov/milestone-documents/treaty-of-paris",
+   "record_hash": "9acbc9fe8917",
+   "count": 3,
+   "texts": [
+    "1783 Treaty of Peace",
+    "1783 Treaty of Paris"
    ]
   },
   {
